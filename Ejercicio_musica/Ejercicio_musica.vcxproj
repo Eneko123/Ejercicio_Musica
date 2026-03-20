@@ -124,6 +124,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Ejercicio_musica.cpp" />
+    <ClCompile Include="Musica.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Musica.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
