@@ -39,3 +39,11 @@
 
 # debug information files
 *.dwo
+
+# Visual
+.vs/
+Debug/
+Release/
+x64/
+x84/
+ExternalLibs/
